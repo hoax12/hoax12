@@ -17,6 +17,10 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=hoax12&color=blue&style=flat&label=Profile+Views" alt="Profile Views"/>
+</p>
+
 ---
 
 ### What I build
