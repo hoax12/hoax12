@@ -1,82 +1,58 @@
-## 👋 Hi, I'm Shreyash Kakde
-🎓 Master's in Computer Science (Artificial Intelligence) @ USC
-💡 I build production-grade AI systems spanning multi-agent orchestration,
-RAG pipelines, and full-stack AI deployment.
+<h1 align="center">Shreyash Kakde</h1>
+
+<p align="center">
+  <strong>MS in Computer Science (AI) @ USC</strong><br/>
+  Building AI systems that reason, retrieve, and act.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shreyash-kakde-718904211">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://shreyashkportfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="mailto:shreyashkakde12@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 ---
 
-### 🚀 What I'm Building
+### What I build
 
-🗺️ **GeoLens** — Full-Stack Multi-Agent AI System  
-Designed a 4-agent sequential pipeline (Scout → Curator → Navigator → Narrator)
-using LangGraph with real-time streaming via Server-Sent Events. Integrated
-GNews, Foursquare, Ticketmaster, and OpenRouteService APIs. Built Redis caching,
-LLM failover (Gemini → Groq LLaMA), and added observability with LangSmith
-(latency, tokens, traces). Stack: FastAPI, Next.js, React, Tailwind, Three.js.
-
-🧭 **PathForward** — AI Decision-Support for Financial Assistance Routing  
-Built an end-to-end pipeline combining LLM-based structured understanding with
-deterministic eligibility logic and explainable ranking. Generates step-by-step
-action plans with document guidance. Stack: FastAPI, React, TypeScript, Gemini.
-
-🎓 **ALFIE** — GraphRAG Intelligent Tutoring System  
-Built a DAG-based knowledge graph with prerequisite enforcement and a backend
-state machine that dynamically locks and unlocks learning paths. Integrated
-GraphRAG retrieval scoped to student learning state. Stack: FastAPI, React Flow,
-Docker, CI/CD.
+I design **multi-agent AI systems**, **RAG pipelines**, and **full-stack AI applications** -- with a focus on healthcare and decision-support domains. My work spans agent orchestration with LangGraph, retrieval-augmented generation, LLM fine-tuning, and real-time streaming architectures.
 
 ---
 
-### 🔬 Research and Specialized Projects
+### Featured projects
 
-🩺 **Biomedical RAG Q&A System**  
-Fine-tuned Mistral-7B with QLoRA on MedQuAD. Built a RAG pipeline using FAISS
-and MiniLM embeddings with PubMed integration. Evaluated using BERTScore F1 for
-semantic accuracy on clinical datasets.
-
-🔬 **Scalpcare — Medical Image Analysis (Research Fellowship, 10 months)**  
-Built a scalp and hair diagnostic tool in collaboration with dermatologists.
-Overcame zero labeled data by collecting data using a video dermatoscope.
-Generates validated diagnostic reports in under 5 minutes.
-
-🏷️ **BiLSTM-CRF NER Model**  
-Implemented named entity recognition using BiLSTM-CRF architecture.
-Benchmarked toward ~0.91 F1 with error analysis and confusion matrix evaluation.
+| Project | What it does |
+|---------|-------------|
+| **[GeoLens](https://github.com/hoax12/GeoLens)** | 4-agent pipeline (LangGraph) powering an interactive 3D globe with real-time news, travel, and cultural insights. Redis caching, LLM failover, LangSmith observability. |
+| **[PathForward](https://github.com/hoax12/PathForward)** | AI decision-support system for LA County financial benefits routing. LLM-based eligibility matching with explainable ranking and step-by-step action plans. |
+| **[ALFIE](https://github.com/hoax12/DO_ALFIE)** | GraphRAG intelligent tutoring system. DAG-based knowledge graph with prerequisite enforcement and a state machine that adapts learning paths per student. |
+| **[MedChatbot](https://github.com/hoax12/MedChatbot)** | Biomedical RAG Q&A -- fine-tuned Mistral-7B (QLoRA) with FAISS retrieval and PubMed integration. BERTScore F1 evaluation on clinical datasets. |
+| **[FinAgent](https://github.com/hoax12/FinAgent)** | Lightweight multi-agent system combining real-time web search with live stock data to answer finance queries. |
+| **[Scalpcare](https://github.com/hoax12/Follicle)** | AI-powered scalp diagnostic tool built with dermatologists over a 10-month research fellowship. Generates validated reports in under 5 minutes. |
 
 ---
 
-### 🛠️ AI Technologies I Work With
+### Tech stack
 
-**Orchestration and Agents:** LangGraph, LangChain, LangSmith, multi-agent pipelines, state machines  
-**RAG and Retrieval:** FAISS, GraphRAG, MiniLM embeddings, retrieve-then-generate  
-**LLMs and Fine-tuning:** Gemini, Groq LLaMA, Mistral-7B, QLoRA, PEFT, prompt engineering  
-**Evaluation:** BERTScore, F1 benchmarking, LangSmith observability  
+**Agents & orchestration:** LangGraph, LangChain, LangSmith, multi-agent pipelines, state machines  
+**RAG & retrieval:** FAISS, GraphRAG, MiniLM embeddings, retrieve-then-generate  
+**LLMs & fine-tuning:** Gemini, Groq, Mistral-7B, QLoRA, PEFT, prompt engineering  
 **Infrastructure:** FastAPI, Redis, Docker, CI/CD, Server-Sent Events  
 **Frontend:** Next.js, React, TypeScript, Tailwind, Three.js  
+**Evaluation:** BERTScore, F1 benchmarking, LangSmith tracing
 
 ---
 
-### 🌱 Currently Exploring
-Advanced MCP architectures, reinforcement learning for agents,
-and efficient LLM fine-tuning techniques.
+### Currently exploring
 
-### 👯 Looking to Collaborate On
-Multi-agent AI systems, RAG pipelines, and applied NLP,
-especially involving intelligent assistants and domain-specific retrieval.
-
-### 💬 Ask Me About
-Multi-agent orchestration, RAG system design, LLM fine-tuning,
-AI observability, and full-stack AI deployment.
+Advanced MCP architectures, reinforcement learning for agents, and efficient LLM fine-tuning.
 
 ---
 
-### 📫 Get in Touch
-[LinkedIn](https://www.linkedin.com/in/shreyashk1/) | 📧 shreyashkakde12@gmail.com
-
-😄 **Pronouns:** He/Him  
-⚡ **Fun fact:** I built a dermatology diagnostic tool validated by real doctors
-that generates scalp health reports in under 5 minutes, powered entirely by AI.
-
----
-
-📌 *Designing AI systems that reason, retrieve, and act — one agent at a time.*
+<p align="center"><em>Designing AI systems that reason, retrieve, and act -- one agent at a time.</em></p>
