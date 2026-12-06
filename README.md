@@ -1,62 +1,81 @@
-<h1 align="center">Shreyash Kakde</h1>
+# Shreyash Kakde
 
-<p align="center">
-  <strong>MS in Computer Science (AI) @ USC</strong><br/>
-  Building AI systems that reason, retrieve, and act.
-</p>
+**AI & Software Engineer | M.S. Computer Science, University of Southern California**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/shreyash-kakde-718904211">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://shreyashkportfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="mailto:shreyashkakde12@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+I build AI systems that combine model capabilities with deterministic software, reliable backend services, and measurable evaluation. My interests span agent orchestration, LLM infrastructure, decision engines, and applied machine learning.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hoax12&color=blue&style=flat&label=Profile+Views" alt="Profile Views"/>
-</p>
+[LinkedIn](https://www.linkedin.com/in/shreyash-kakde-718904211) · [Portfolio](https://shreyashkportfolio.netlify.app/) · [Email](mailto:shreyashkakde12@gmail.com)
 
 ---
 
-### What I build
+## Featured engineering projects
 
-I design **multi-agent AI systems**, **RAG pipelines**, and **full-stack AI applications** -- with a focus on healthcare and decision-support domains. My work spans agent orchestration with LangGraph, retrieval-augmented generation, LLM fine-tuning, and real-time streaming architectures.
+### [SlackLine](https://github.com/hoax12/SlackLine) — Constraint-aware AI planning
+
+A six-stage planning pipeline that separates model-based ranking and narration from deterministic scheduling, transit verification, and feasibility auditing.
+
+- Indexed BART and Caltrain GTFS schedules in SQLite, with memoized in-memory timetable lookups, bounded repair, and keyless fallback.
+- Recorded **0/105 proven hard-constraint violations** for each of the keyless and hybrid planners versus **27/105 (25.7%)** for the LLM-only baseline on feasible development runs.
+- Reduced offline cold p50 planning latency from **18.84–28.14 s to 1.70–2.48 s** across three benchmark personas; warm p50 reached **184–236 ms**.
+
+`Python` · `FastAPI` · `SQLite` · `GTFS` · `Gemini` · `Groq` · `React` · `SSE`
+
+[Architecture and setup](https://github.com/hoax12/SlackLine#architecture) · [Benchmark results](https://github.com/hoax12/SlackLine/blob/main/docs/RESULTS.md)
+
+### [PathForward](https://github.com/hoax12/PathForward) — Policy-aware decision engine
+
+A utility assistance screening prototype that uses typed, confirmed facts and versioned YAML policies to produce deterministic screening outcomes, with optional LLM-based fact proposals.
+
+- Built adaptive intake, transactional PostgreSQL session state, fact revisions, and version-pinned policy evaluation.
+- Matched **60/60 frozen synthetic reference dispositions**, including **10/10 correct abstentions**; the 20-case holdout was visible during development.
+- Recorded **174–244 ms successful-request p95** in two isolated local six-user load tests, completing 84/84 sessions in each run.
+
+`Python` · `FastAPI` · `PostgreSQL` · `SQLAlchemy` · `Alembic` · `Docker` · `React` · `k6`
+
+[Demo and setup](https://github.com/hoax12/PathForward) · [Evaluation](https://github.com/hoax12/PathForward/blob/master/docs/EVALUATION.md) · [Performance](https://github.com/hoax12/PathForward/blob/master/docs/PERFORMANCE.md)
+
+### [GeoLens](https://github.com/hoax12/GeoLens) — Resilient multi-agent orchestration
+
+An interactive 3D globe backed by parallel city-intelligence agents and a sequential four-agent planning workflow. Implements provider failover, partial-state recovery, Redis TTL caching, live SSE progress, and per-agent LangSmith tracing.
+
+`LangGraph` · `FastAPI` · `Redis` · `Next.js` · `TypeScript` · `Three.js`
+
+### [ALFIE](https://github.com/hoax12/DO_ALFIE) — Graph-based intelligent tutoring
+
+A state-aware GraphRAG tutoring system with DAG prerequisite enforcement, mastery-driven state transitions, and concept-scoped retrieval.
+
+`Python` · `FastAPI` · `React Flow` · `DigitalOcean Gradient` · `Docker`
+
+### [MedChatbot](https://github.com/hoax12/MedChatbot) — Biomedical language model adaptation
+
+A biomedical Q&A system combining MiniLM embeddings, FAISS retrieval, and QLoRA fine-tuning of Mistral-7B. The repository reports BERTScore F1 of **0.88–0.90** for its fine-tuned RAG configuration, compared with **0.838** for vanilla Mistral-7B.
+
+`PyTorch ecosystem` · `Transformers` · `PEFT` · `QLoRA` · `FAISS` · `Gradio`
+
+Additional project: [FinAgent](https://github.com/hoax12/FinAgent) — multi-agent web search and financial data retrieval.
+
+> Results above are project-reported research or local benchmark measurements. See the linked reports for sample sizes, experimental conditions, baselines, and limitations.
 
 ---
 
-### Featured projects
+## Technical toolkit
 
-| Project | What it does |
-|---------|-------------|
-| **[GeoLens](https://github.com/hoax12/GeoLens)** | 4-agent pipeline (LangGraph) powering an interactive 3D globe with real-time news, travel, and cultural insights. Redis caching, LLM failover, LangSmith observability. |
-| **[PathForward](https://github.com/hoax12/PathForward)** | AI decision-support system for LA County financial benefits routing. LLM-based eligibility matching with explainable ranking and step-by-step action plans. |
-| **[ALFIE](https://github.com/hoax12/DO_ALFIE)** | GraphRAG intelligent tutoring system. DAG-based knowledge graph with prerequisite enforcement and a state machine that adapts learning paths per student. |
-| **[MedChatbot](https://github.com/hoax12/MedChatbot)** | Biomedical RAG Q&A -- fine-tuned Mistral-7B (QLoRA) with FAISS retrieval and PubMed integration. BERTScore F1 evaluation on clinical datasets. |
-| **[FinAgent](https://github.com/hoax12/FinAgent)** | Lightweight multi-agent system combining real-time web search with live stock data to answer finance queries. |
-| **[Scalpcare](https://github.com/hoax12/Follicle)** | AI-powered scalp diagnostic tool built with dermatologists over a 10-month research fellowship. Generates validated reports in under 5 minutes. |
+| Area | Technologies & engineering practices |
+| --- | --- |
+| Languages & web | Python, TypeScript, React, Next.js, FastAPI |
+| AI systems | LangGraph, LangChain, Gemini, Groq, structured outputs, provider failover |
+| ML & retrieval | Transformers, QLoRA, PEFT, FAISS, MiniLM, GraphRAG |
+| Backend & data | PostgreSQL, SQLite, Redis, SQLAlchemy, Alembic, REST, SSE |
+| Infrastructure | Docker, CI/CD, caching, rate limiting, fault-tolerant workflows |
+| Evaluation & observability | pytest, Playwright, k6, LangSmith, BERTScore, golden tests, comparative benchmarks |
 
----
+## Current focus
 
-### Tech stack
-
-**Agents & orchestration:** LangGraph, LangChain, LangSmith, multi-agent pipelines, state machines  
-**RAG & retrieval:** FAISS, GraphRAG, MiniLM embeddings, retrieve-then-generate  
-**LLMs & fine-tuning:** Gemini, Groq, Mistral-7B, QLoRA, PEFT, prompt engineering  
-**Infrastructure:** FastAPI, Redis, Docker, CI/CD, Server-Sent Events  
-**Frontend:** Next.js, React, TypeScript, Tailwind, Three.js  
-**Evaluation:** BERTScore, F1 benchmarking, LangSmith tracing
+- Reliable agentic systems: typed state, bounded recovery, tool orchestration, and deterministic verification.
+- AI infrastructure: inference serving, performance profiling, caching, and cost–latency–quality trade-offs.
+- Evaluation: reproducible benchmarks, independent checkers, failure analysis, and regression testing.
 
 ---
 
-### Currently exploring
-
-Advanced MCP architectures, reinforcement learning for agents, and efficient LLM fine-tuning.
-
----
-
-<p align="center"><em>Designing AI systems that reason, retrieve, and act -- one agent at a time.</em></p>
+**Interested in AI engineering, ML systems, and backend software engineering opportunities.**  
+[Connect on LinkedIn](https://www.linkedin.com/in/shreyash-kakde-718904211)
